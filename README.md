@@ -13,6 +13,8 @@
 
 **DollarDollar has evolved into FinPal** as part of the PalStack ecosystem. This represents a complete architectural modernization with enhanced features and deployment flexibility for both self-hosted and managed hosting scenarios.
 
+Please refer to this new repo : https://github.com/palStack-io/finpal-core
+
 ## About PalStack
 
 > *"That's what pals do – they show up and help with the everyday stuff."*
